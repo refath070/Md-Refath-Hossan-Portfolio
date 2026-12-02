@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#142126">
-  <meta name="description" content="Portfolio of Md Refath Hossan — Disaster Management researcher working across GIS, remote sensing, climate science, machine learning and geospatial decision support.">
+  <meta name="theme-color" content="#12263a">
+  <meta name="description" content="Md Refath Hossan — Disaster Management researcher working across GIS, remote sensing, climate science, GeoAI and spatial decision support.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Md Refath Hossan | Geospatial Research Portfolio">
-  <meta property="og:description" content="GIS, remote sensing, climate research and interactive geospatial tools for environmental resilience.">
+  <meta property="og:title" content="Md Refath Hossan | Research Portfolio">
+  <meta property="og:description" content="Research, geospatial intelligence and practical digital tools for climate resilience.">
   <meta property="og:image" content="assets/img/og-cover.svg">
-  <title>Md Refath Hossan | Geospatial Research Portfolio</title>
+  <title>Md Refath Hossan | Academic & Research Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,267 +17,333 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <!-- Inline icon library: keeps the portfolio independent of external icon packages. -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M5 8.5V19M5 5.2v.1M10 19v-6.2c0-2 1.1-3.3 3-3.3s3 1.3 3 3.3V19M10 10v9M3 3h18v18H3z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.2 1.3-4.2-2.2-5.9-2.7M15 21v-3.3c0-1 .1-1.5-.5-2 3.2-.4 6.5-1.6 6.5-7.1a5.5 5.5 0 0 0-1.5-3.8 5.1 5.1 0 0 0-.1-3.8s-1.2-.4-4 1.5a13.7 13.7 0 0 0-7.2 0C5.4.6 4.2 1 4.2 1a5.1 5.1 0 0 0-.1 3.8 5.5 5.5 0 0 0-1.5 3.8c0 5.5 3.3 6.7 6.5 7.1-.6.5-.6 1.1-.6 2V21"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.7 2.7 8.3 2.7 12 0v-5M22 9v6"/></symbol>
+    <symbol id="i-research" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M7 16V8h2.2l2.8 4 2.8-4H17v8M7 12h10"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15m6-12v15"/></symbol>
+    <symbol id="i-satellite" viewBox="0 0 24 24"><path d="m4 4 5 5m6 6 5 5M7 2l5 5-5 5-5-5 5-5Zm10 10 5 5-5 5-5-5 5-5ZM9 15l6-6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5m0 14h17M7 15l4-4 3 2 6-7"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.7 2.7 8.3 2.7 12 0v-5M22 9v6"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5ZM4 18a2.5 2.5 0 0 1 2.5-2.5H20"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c-8 0-14 3-14 10a6 6 0 0 0 6 6c7 0 10-8 8-16Z"/><path d="M4 21c3-5 7-8 12-11"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 8c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v5m6-5v5M9 18v5m6-5v5M1 9h5m-5 6h5m12-6h5m-5 6h5M10 10h4v4h-4z"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m8.2 13-1 8 4.8-2.5 4.8 2.5-1-8"/></symbol>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
-  <header class="site-header" id="top">
+
+  <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Md Refath Hossan home">
+      <a class="brand" href="#home" aria-label="Md Refath Hossan home">
         <span class="brand-mark">RH</span>
-        <span class="brand-name">Md Refath Hossan<span class="brand-dot">.</span></span>
+        <span class="brand-name">REFATH HOSSAN<span>.</span></span>
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
-        <span></span><span></span>
+        <svg class="icon"><use href="#i-menu"/></svg>
       </button>
       <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
-        <a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="#contact">Contact <svg class="icon icon-small"><use href="#i-arrow"/></svg></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero section-shell">
+    <section class="hero" id="home">
       <div class="hero-grid container">
         <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="eyebrow-line"></span> ENVIRONMENTAL &amp; GEOSPATIAL RESEARCH</div>
-          <h1>Mapping a changing world. <span class="gradient-text">Making research matter.</span></h1>
-          <p class="hero-lede">I’m <strong>Md Refath Hossan</strong>, a Disaster Management researcher working across GIS, remote sensing, climate science and artificial intelligence. I turn spatial data into evidence that can support climate resilience and better environmental decisions.</p>
+          <div class="eyebrow"><span class="eyebrow-mark"></span> ACADEMIC · RESEARCH · GEOSPATIAL SCIENCE</div>
+          <p class="hero-overline">MD REFATH HOSSAN</p>
+          <h1>Understanding places.<br><span class="hero-highlight">Building resilience.</span></h1>
+          <p class="hero-role">Disaster Management Researcher <span>·</span> GIS &amp; Remote Sensing</p>
+          <p class="hero-lede">I work at the intersection of environmental science, climate research and geospatial technology. My research uses satellite data, GIS and machine learning to understand environmental challenges and support evidence-based decisions.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-            <a class="btn btn-secondary" href="assets/cv/Md_Refath_Hossan_Public_CV.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#projects">Explore research <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a class="button button-outline" href="assets/cv/Md_Refath_Hossan_Public_CV.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download CV</a>
           </div>
-          <div class="hero-links">
-            <a href="mailto:refath.refathhossan10@gmail.com">refath.refathhossan10@gmail.com</a>
-            <span class="link-separator">/</span>
-            <a href="https://github.com/refath070" target="_blank" rel="noopener">GitHub profile ↗</a>
+          <div class="hero-social" aria-label="Professional profiles">
+            <a class="social-link" href="https://scholar.google.com/citations?user=ZbpOUv8AAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg class="icon"><use href="#i-scholar"/></svg></a>
+            <a class="social-link" href="https://www.researchgate.net/profile/Md-Refath-Hossan/research" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><svg class="icon"><use href="#i-research"/></svg></a>
+            <a class="social-link" href="https://www.linkedin.com/in/md-refath-hossan-641377187/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+            <a class="social-link" href="https://github.com/refath070" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+            <a class="social-link" href="mailto:refath.refathhossan10@gmail.com" aria-label="Email" title="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
           </div>
+          <div class="hero-location"><svg class="icon"><use href="#i-location"/></svg> Bangladesh <span class="location-divider"></span> Available for research collaboration</div>
         </div>
-        <div class="hero-visual reveal reveal-delay" aria-label="Abstract geospatial data illustration">
-          <div class="visual-orbit orbit-one"></div>
-          <div class="visual-orbit orbit-two"></div>
-          <div class="visual-grid"></div>
-          <div class="map-glow"></div>
-          <svg class="hero-map" viewBox="0 0 520 440" role="img" aria-label="Abstract topographic map with heat-analysis points">
-            <defs>
-              <linearGradient id="mapStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5de0c0"/><stop offset="1" stop-color="#5d9cff"/></linearGradient>
-              <radialGradient id="heatA"><stop offset="0" stop-color="#ffb45e" stop-opacity=".95"/><stop offset="1" stop-color="#ff775e" stop-opacity="0"/></radialGradient>
-              <radialGradient id="heatB"><stop offset="0" stop-color="#4de1c1" stop-opacity=".8"/><stop offset="1" stop-color="#4de1c1" stop-opacity="0"/></radialGradient>
-            </defs>
-            <path d="M60 210 C92 145 144 142 166 103 C190 62 252 72 272 104 C292 137 334 117 360 151 C385 183 431 177 445 224 C457 263 415 293 383 305 C344 319 345 366 299 368 C250 370 229 339 190 352 C143 368 109 334 113 296 C116 263 37 266 60 210Z" fill="#102b3a" stroke="url(#mapStroke)" stroke-width="2" opacity=".95"/>
-            <path d="M82 217 C115 174 154 177 181 132 C209 86 248 104 265 132 C285 162 326 145 349 174 C374 206 416 204 420 235 C425 266 383 281 356 293 C321 308 323 342 292 344 C255 347 232 313 194 328 C155 344 129 314 135 286 C141 256 63 255 82 217Z" fill="none" stroke="#5de0c0" stroke-opacity=".35" stroke-width="1.2"/>
-            <path d="M112 218 C140 193 166 199 192 161 C216 127 246 135 260 159 C278 188 316 173 338 197 C360 221 392 222 391 243 C389 266 354 273 329 285 C299 299 300 319 279 319 C249 319 228 293 198 307 C168 320 148 297 154 275 C162 248 97 250 112 218Z" fill="none" stroke="#5d9cff" stroke-opacity=".38" stroke-width="1.2"/>
-            <path d="M150 221 C175 207 188 213 207 185 C226 159 244 166 255 188 C268 212 302 198 319 218 C336 238 365 238 359 252 C352 269 325 268 306 279 C283 291 280 300 264 297 C242 294 226 276 204 287 C182 298 166 280 174 263 C184 241 137 238 150 221Z" fill="none" stroke="#5de0c0" stroke-opacity=".42" stroke-width="1.1"/>
-            <circle cx="205" cy="194" r="65" fill="url(#heatA)"/><circle cx="318" cy="247" r="76" fill="url(#heatB)"/><circle cx="365" cy="184" r="45" fill="url(#heatA)"/>
-            <g fill="#f7bd75" stroke="#0b1727" stroke-width="3"><circle cx="205" cy="194" r="6"/><circle cx="365" cy="184" r="5"/></g>
-            <g fill="#5de0c0" stroke="#0b1727" stroke-width="3"><circle cx="318" cy="247" r="6"/><circle cx="153" cy="286" r="4"/></g>
-            <path d="M205 194 L255 142 L315 142" stroke="#f7bd75" stroke-width="1.3" stroke-dasharray="4 5" fill="none"/><path d="M318 247 L376 295 L430 295" stroke="#5de0c0" stroke-width="1.3" stroke-dasharray="4 5" fill="none"/>
-          </svg>
-          <div class="floating-label label-top"><span class="pulse-dot"></span> SPATIAL INTELLIGENCE</div>
-          <div class="floating-label label-bottom"><span class="label-coord">22.82°N / 89.55°E</span><span>KHULNA, BANGLADESH</span></div>
-          <div class="visual-caption">DATA · PLACE · IMPACT</div>
+
+        <div class="hero-profile reveal reveal-delay">
+          <div class="portrait-backdrop"></div>
+          <div class="portrait-frame">
+            <img src="assets/img/refath-hossan.webp" alt="Professional portrait of Md Refath Hossan" fetchpriority="high">
+          </div>
+          <div class="portrait-caption">
+            <span class="caption-label">ACADEMIC BACKGROUND</span>
+            <strong>M.Sc. in Disaster Management</strong>
+            <span>Khulna University of Engineering &amp; Technology</span>
+          </div>
+          <div class="portrait-tag tag-top"><span class="tag-pulse"></span> GEOSPATIAL RESEARCH</div>
+          <div class="portrait-tag tag-side"><svg class="icon"><use href="#i-satellite"/></svg> GIS · RS · GeoAI</div>
         </div>
       </div>
-      <div class="container hero-bottom reveal">
-        <span class="hero-bottom-label">RESEARCH AT A GLANCE</span>
-        <div class="hero-stats">
-          <div class="stat"><strong>09</strong><span>Journal publications</span></div>
-          <div class="stat"><strong>03</strong><span>Interactive web tools</span></div>
-          <div class="stat"><strong>04</strong><span>Conference contributions</span></div>
-          <div class="stat"><strong>06</strong><span>Manuscripts under review</span></div>
-        </div>
+
+      <div class="container metrics-bar reveal">
+        <div class="metrics-intro">RESEARCH<br>AT A GLANCE</div>
+        <div class="metric"><strong>09</strong><span>Journal articles</span></div>
+        <div class="metric"><strong>06</strong><span>Manuscripts under review</span></div>
+        <div class="metric"><strong>04</strong><span>Conference contributions</span></div>
+        <div class="metric"><strong>03</strong><span>Interactive research tools</span></div>
       </div>
     </section>
 
     <section class="section about-section" id="about">
-      <div class="container two-col">
-        <div class="section-heading reveal">
-          <div class="eyebrow"><span class="eyebrow-line"></span> 01 / ABOUT</div>
-          <h2>Research with a <span class="gradient-text">spatial perspective.</span></h2>
-          <p class="section-intro">I am interested in how environmental and climatic processes shape places, communities and ecosystems.</p>
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+          <span class="section-index">01 / PROFILE</span>
+          <h2>Research grounded in <em>place</em> and purpose.</h2>
+          <p class="aside-note">A geospatial perspective on environmental change, climate risk and resilient development.</p>
         </div>
-        <div class="about-content reveal">
-          <p>I hold an M.Sc. in Disaster Management from the Institute of Disaster Management, Khulna University of Engineering and Technology (KUET), and a B.Sc. in Environmental Science and Disaster Management from Gopalganj Science and Technology University.</p>
-          <p>My research combines satellite observations, GIS, machine learning and spatial decision-support methods to investigate urban heat, environmental vulnerability, flood susceptibility, water security and climate-related risks. I am particularly interested in developing practical, reproducible geospatial tools that make research outputs easier to explore and use.</p>
-          <div class="focus-tags">
-            <span>Climate resilience</span><span>Urban environments</span><span>GeoAI</span><span>Digital twins</span><span>Environmental assessment</span>
+        <div class="section-main reveal">
+          <p class="lead-paragraph">I am an environmental and disaster management researcher with an M.Sc. in Disaster Management from the <strong>Khulna University of Engineering and Technology (KUET)</strong> and a B.Sc. in Environmental Science and Disaster Management from <strong>Gopalganj Science and Technology University (GSTU)</strong>.</p>
+          <p>My work brings together GIS, remote sensing, spatial analysis and machine learning to investigate urban heat, climate and disaster vulnerability, water security, hydroclimatic hazards and environmental change. I am interested in translating complex spatial evidence into accessible tools and practical insights for planning, risk reduction and sustainable development.</p>
+          <div class="profile-facts">
+            <div><span class="fact-label">CURRENT QUALIFICATION</span><strong>M.Sc. Disaster Management</strong><small>KUET · CGPA 3.75 / 4.00</small></div>
+            <div><span class="fact-label">RESEARCH APPROACH</span><strong>Data-driven &amp; interdisciplinary</strong><small>GIS · Remote sensing · Machine learning</small></div>
+          </div>
+          <div class="research-tags">
+            <span>Climate science</span><span>Urban heat</span><span>Environmental vulnerability</span><span>GeoAI</span><span>Digital twins</span><span>Water security</span>
           </div>
         </div>
       </div>
-      <div class="container research-strip reveal">
-        <div class="strip-label">RESEARCH INTERESTS</div>
-        <div class="interest-grid">
-          <div><span class="interest-number">01</span><strong>Urban climate &amp; heat exposure</strong></div>
-          <div><span class="interest-number">02</span><strong>GIS &amp; remote sensing</strong></div>
-          <div><span class="interest-number">03</span><strong>Hydroclimatic hazards</strong></div>
-          <div><span class="interest-number">04</span><strong>Environmental vulnerability</strong></div>
-          <div><span class="interest-number">05</span><strong>Machine learning &amp; GeoAI</strong></div>
-          <div><span class="interest-number">06</span><strong>Digital twins &amp; decision support</strong></div>
+    </section>
+
+    <section class="research-areas">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <span class="section-index">RESEARCH DIRECTIONS</span>
+          <h2>Questions that guide my work</h2>
+          <p>Connecting environmental observations, spatial methods and real-world decision needs.</p>
+        </div>
+        <div class="area-grid">
+          <article class="area-card reveal"><span class="area-icon"><svg class="icon"><use href="#i-satellite"/></svg></span><h3>GIS &amp; Remote Sensing</h3><p>Satellite-derived indicators, spatial analysis, land-surface processes and geospatial monitoring.</p></article>
+          <article class="area-card reveal"><span class="area-icon"><svg class="icon"><use href="#i-chart"/></svg></span><h3>Urban Heat &amp; Climate</h3><p>Urban thermal patterns, heat exposure, microclimate and blue-green-gray landscape relationships.</p></article>
+          <article class="area-card reveal"><span class="area-icon"><svg class="icon"><use href="#i-cpu"/></svg></span><h3>GeoAI &amp; Machine Learning</h3><p>Machine-learning models and spatial decision-support methods for environmental assessment.</p></article>
+          <article class="area-card reveal"><span class="area-icon"><svg class="icon"><use href="#i-shield"/></svg></span><h3>Climate &amp; Disaster Risk</h3><p>Vulnerability assessment, flood and waterlogging susceptibility, evacuation and resilience planning.</p></article>
+          <article class="area-card reveal"><span class="area-icon"><svg class="icon"><use href="#i-waves"/></svg></span><h3>Water Security &amp; WASH</h3><p>Urban water vulnerability, Water Poverty Index and geospatial evidence for resilient investment.</p></article>
+          <article class="area-card reveal"><span class="area-icon"><svg class="icon"><use href="#i-layers"/></svg></span><h3>Digital Twins &amp; Decision Support</h3><p>Integrating spatial data and predictive approaches to explore scenarios and support planning.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section projects-section" id="projects">
       <div class="container">
-        <div class="section-topline reveal">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-line"></span> 02 / INTERACTIVE PROJECTS</div>
-            <h2>Explore my <span class="gradient-text">geospatial tools.</span></h2>
-          </div>
-          <p class="section-note">A selection of browser-based applications built to make spatial analysis and decision-support workflows more accessible.</p>
+        <div class="section-heading reveal">
+          <span class="section-index">02 / SELECTED DIGITAL WORK</span>
+          <h2>Research you can <em>explore.</em></h2>
+          <p>Interactive applications developed to make geospatial analysis more accessible. Open each tool to explore its maps, analysis and available data downloads.</p>
         </div>
         <div class="project-grid">
-          <article class="project-card project-featured reveal">
-            <div class="project-art art-world">
-              <div class="art-top"><span>01 / GOOGLE EARTH ENGINE</span><span class="live-pill"><i></i> LIVE APP</span></div>
-              <img src="assets/img/world-heat.svg" alt="Abstract global heat analysis map illustration">
-              <div class="art-coordinate">GLOBAL VIEW <span>●</span> HEAT ANALYSIS</div>
+          <article class="project-card project-world reveal">
+            <div class="project-visual">
+              <img src="assets/img/project-world.svg" alt="Illustrative global heat analysis visual" loading="lazy">
+              <span class="project-number">01</span>
+              <span class="project-type"><svg class="icon"><use href="#i-globe"/></svg> GOOGLE EARTH ENGINE</span>
             </div>
-            <div class="project-body">
-              <div class="project-kicker">GLOBAL · HEAT MAPPING</div>
+            <div class="project-content">
+              <div class="project-kicker">GLOBAL ENVIRONMENTAL MONITORING</div>
               <h3>World Heat Analysis</h3>
-              <p>An interactive Google Earth Engine application for exploring global heat patterns. Open the app to inspect the map and access the data and outputs made available with the project.</p>
-              <div class="project-tags"><span>Google Earth Engine</span><span>Remote Sensing</span><span>Global Analysis</span></div>
-              <a class="text-link" href="https://ee-refathrefathhossan10.projects.earthengine.app/view/world-heat-analysis" target="_blank" rel="noopener">Launch application <span>↗</span></a>
+              <p>An interactive global heat-analysis application designed to explore spatial patterns in land-surface temperature and environmental conditions.</p>
+              <div class="project-tags"><span>Global mapping</span><span>Earth Engine</span><span>Heat analysis</span></div>
+              <a class="project-link" href="https://ee-refathrefathhossan10.projects.earthengine.app/view/world-heat-analysis" target="_blank" rel="noopener">Open application <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
           </article>
-          <article class="project-card reveal reveal-delay">
-            <div class="project-art art-bangladesh">
-              <div class="art-top"><span>02 / GOOGLE EARTH ENGINE</span><span class="live-pill"><i></i> LIVE APP</span></div>
-              <img src="assets/img/bangladesh-heat.svg" alt="Abstract Bangladesh heat stress map illustration">
-              <div class="art-coordinate">BANGLADESH <span>●</span> HEAT STRESS</div>
+
+          <article class="project-card project-bangladesh reveal">
+            <div class="project-visual">
+              <img src="assets/img/project-bangladesh.svg" alt="Illustrative Bangladesh heat stress mapping visual" loading="lazy">
+              <span class="project-number">02</span>
+              <span class="project-type"><svg class="icon"><use href="#i-map"/></svg> GOOGLE EARTH ENGINE</span>
             </div>
-            <div class="project-body">
-              <div class="project-kicker">BANGLADESH · CLIMATE</div>
+            <div class="project-content">
+              <div class="project-kicker">NATIONAL-SCALE CLIMATE APPLICATION</div>
               <h3>Heat Stress Bangladesh</h3>
-              <p>A country-focused interactive application for exploring heat-stress patterns across Bangladesh, with access to the project map and available data outputs.</p>
-              <div class="project-tags"><span>Heat Stress</span><span>Google Earth Engine</span><span>Bangladesh</span></div>
-              <a class="text-link" href="https://ee-refathrefathhossan10.projects.earthengine.app/view/heat-stress-bangladesh" target="_blank" rel="noopener">Launch application <span>↗</span></a>
+              <p>A Bangladesh-focused interactive application for visualising heat-stress patterns and exploring geographic variation across the country.</p>
+              <div class="project-tags"><span>Bangladesh</span><span>Heat stress</span><span>Spatial visualisation</span></div>
+              <a class="project-link" href="https://ee-refathrefathhossan10.projects.earthengine.app/view/heat-stress-bangladesh" target="_blank" rel="noopener">Open application <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
           </article>
-          <article class="project-card reveal">
-            <div class="project-art art-ahp">
-              <div class="art-top"><span>03 / WEB-BASED TOOL</span><span class="live-pill"><i></i> LIVE APP</span></div>
-              <img src="assets/img/ahp-tool.svg" alt="AHP pairwise comparison and weighting interface illustration">
-              <div class="art-coordinate">MCDA <span>●</span> AHP WEIGHTING</div>
+
+          <article class="project-card project-ahp reveal">
+            <div class="project-visual">
+              <img src="assets/img/project-ahp.svg" alt="Illustrative AHP decision-support calculator visual" loading="lazy">
+              <span class="project-number">03</span>
+              <span class="project-type"><svg class="icon"><use href="#i-chart"/></svg> WEB-BASED DECISION SUPPORT</span>
             </div>
-            <div class="project-body">
-              <div class="project-kicker">GIS · MCDA · DECISION SUPPORT</div>
+            <div class="project-content">
+              <div class="project-kicker">MULTI-CRITERIA DECISION ANALYSIS</div>
               <h3>AHP Hazard Weight Calculator</h3>
-              <p>A browser-based Analytical Hierarchy Process tool designed to support pairwise comparisons and transparent criterion weighting for GIS-based multi-criteria decision analysis.</p>
-              <div class="project-tags"><span>AHP</span><span>MCDA</span><span>AHP · MCDA · GIS</span></div>
-              <a class="text-link" href="https://refath070.github.io/AHP-Weight-Calculator/" target="_blank" rel="noopener">Open calculator <span>↗</span></a>
+              <p>A web-based AHP tool for pairwise comparisons, group weights, consistency diagnostics, sensitivity analysis and hazard validation. Supports 3–25 indicators and 2–20 respondents.</p>
+              <div class="project-tags"><span>AHP / MCDA</span><span>Consistency</span><span>CSV &amp; figure export</span></div>
+              <a class="project-link" href="https://refath070.github.io/AHP-Weight-Calculator/" target="_blank" rel="noopener">Open calculator <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
           </article>
         </div>
-        <div class="data-note reveal"><span class="data-note-icon">↓</span><p><strong>Open access to project outputs.</strong> Where enabled, data and analysis outputs can be downloaded directly from the applications. The AHP calculator also supports CSV, PNG and PDF exports.</p></div>
+        <div class="project-note reveal"><svg class="icon"><use href="#i-database"/></svg><p><strong>Explore the applications directly.</strong> Each project opens in its own web application. Use the in-app controls to inspect the visual outputs and access the data or export options provided by that tool.</p></div>
       </div>
     </section>
 
-    <section class="section research-section" id="research">
+    <section class="section publications-section" id="publications">
       <div class="container">
-        <div class="section-topline reveal">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-line"></span> 03 / RESEARCH OUTPUT</div>
-            <h2>Selected <span class="gradient-text">publications.</span></h2>
-          </div>
-          <p class="section-note">Peer-reviewed research spanning urban climate, environmental assessment, flood susceptibility and geospatial decision support.</p>
+        <div class="section-heading reveal">
+          <span class="section-index">03 / SCHOLARLY OUTPUT</span>
+          <h2>Publications &amp; <em>research outputs.</em></h2>
+          <p>Selected journal articles and manuscripts, based on the academic CV provided.</p>
         </div>
-        <div class="publication-toolbar reveal">
-          <span><strong>09</strong> JOURNAL PUBLICATIONS</span>
-          <span class="toolbar-line"></span>
-          <span class="toolbar-hint">Select a DOI to view the paper</span>
+        <div class="publication-summary reveal">
+          <div><strong>09</strong><span>Journal articles</span></div>
+          <div><strong>06</strong><span>Manuscripts under review</span></div>
+          <div><strong>04</strong><span>Conference contributions</span></div>
+          <a href="https://scholar.google.com/citations?user=ZbpOUv8AAAAJ&amp;hl=en" target="_blank" rel="noopener" class="scholar-button"><svg class="icon"><use href="#i-scholar"/></svg> View Google Scholar <svg class="icon icon-small"><use href="#i-arrow"/></svg></a>
         </div>
+
         <div class="publication-list">
-          <article class="publication reveal"><span class="pub-index">01</span><div class="pub-main"><h3>Transition of blue space in the urban area of Khulna City Corporation using geospatial and machine learning techniques</h3><div class="pub-meta"><span>Scientific Reports</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1038/s41598-026-52656-8" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">02</span><div class="pub-main"><h3>Geospatial Analysis of Urban Heat Exposure and Environmental Vulnerability Using Remote Sensing in Khulna City, Bangladesh</h3><div class="pub-meta"><span>GeoJournal</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s10708-026-11726-0" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">03</span><div class="pub-main"><h3>Heavy Metal Contamination in Soil, Rice and Vegetables: Health Risks and Ecological Implications by Multivariate and Spatial Analysis in Nagarkanda, Bangladesh</h3><div class="pub-meta"><span>Discover Soil</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s44378-026-00349-z" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">04</span><div class="pub-main"><h3>A geospatial techniques driven model to reassess cyclone shelter planning with respect to accessibility and accommodation capacity</h3><div class="pub-meta"><span>Discover Hazards</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s44475-026-00028-1" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">05</span><div class="pub-main"><h3>Linking digital twin paradigm for urban heat monitoring and policy integration to building smart city climate resilience</h3><div class="pub-meta"><span>Discover Cities</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s44327-025-00179-8" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">06</span><div class="pub-main"><h3>Spatiotemporal analysis of vegetation influence on land surface temperature and urban heat Island using a digital twin framework</h3><div class="pub-meta"><span>Discover Cities</span><span>2025</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s44327-025-00175-y" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">07</span><div class="pub-main"><h3>Flood and waterlogging susceptibility assessment of Jashore district using analytical hierarchy process (AHP) and GIS-based spatial analysis</h3><div class="pub-meta"><span>Discover Water</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s43832-026-00368-5" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">08</span><div class="pub-main"><h3>Integrating the Analytical Hierarchy Process (AHP) and Geographic Information System (GIS) for flood susceptibility mapping in Sunamganj district</h3><div class="pub-meta"><span>Discover Hazards</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s44475-026-00065-w" target="_blank" rel="noopener">DOI ↗</a></article>
-          <article class="publication reveal"><span class="pub-index">09</span><div class="pub-main"><h3>Geospatial driven machine learning approach for flood susceptibility mapping in southeastern region of Bangladesh</h3><div class="pub-meta"><span>Discover Geoscience</span><span>2026</span></div></div><a class="doi-link" href="https://doi.org/10.1007/s44288-026-00572-9" target="_blank" rel="noopener">DOI ↗</a></article>
+          <article class="publication-item reveal"><span class="pub-no">01</span><div><h3>Transition of blue space in the urban area of Khulna City Corporation using geospatial and machine learning techniques</h3><p><em>Scientific Reports</em> · 2026</p></div><a href="https://doi.org/10.1038/s41598-026-52656-8" target="_blank" rel="noopener" aria-label="Open DOI for publication 1">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">02</span><div><h3>Geospatial Analysis of Urban Heat Exposure and Environmental Vulnerability Using Remote Sensing in Khulna City, Bangladesh</h3><p><em>GeoJournal</em> · 2026</p></div><a href="https://doi.org/10.1007/s10708-026-11726-0" target="_blank" rel="noopener" aria-label="Open DOI for publication 2">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">03</span><div><h3>Heavy Metal Contamination in Soil, Rice and Vegetables: Health Risks and Ecological Implications by Multivariate and Spatial Analysis in Nagarkanda, Bangladesh</h3><p><em>Discover Soil</em> · 2026</p></div><a href="https://doi.org/10.1007/s44378-026-00349-z" target="_blank" rel="noopener" aria-label="Open DOI for publication 3">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">04</span><div><h3>A geospatial techniques driven model to reassess cyclone shelter planning with respect to accessibility and accommodation capacity</h3><p><em>Discover Hazards</em> · 2026</p></div><a href="https://doi.org/10.1007/s44475-026-00028-1" target="_blank" rel="noopener" aria-label="Open DOI for publication 4">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">05</span><div><h3>Linking digital twin paradigm for urban heat monitoring and policy integration to building smart city climate resilience</h3><p><em>Discover Cities</em> · 2026</p></div><a href="https://doi.org/10.1007/s44327-025-00179-8" target="_blank" rel="noopener" aria-label="Open DOI for publication 5">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">06</span><div><h3>Spatiotemporal analysis of vegetation influence on land surface temperature and urban heat island using a digital twin framework</h3><p><em>Discover Cities</em> · 2025</p></div><a href="https://doi.org/10.1007/s44327-025-00175-y" target="_blank" rel="noopener" aria-label="Open DOI for publication 6">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">07</span><div><h3>Flood and waterlogging susceptibility assessment of Jashore district using analytical hierarchy process (AHP) and GIS-based spatial analysis</h3><p><em>Discover Water</em> · 2026</p></div><a href="https://doi.org/10.1007/s43832-026-00368-5" target="_blank" rel="noopener" aria-label="Open DOI for publication 7">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">08</span><div><h3>Integrating the Analytical Hierarchy Process (AHP) and Geographic Information System (GIS) for flood susceptibility mapping in Sunamganj district</h3><p><em>Discover Hazards</em> · 2026</p></div><a href="https://doi.org/10.1007/s44475-026-00065-w" target="_blank" rel="noopener" aria-label="Open DOI for publication 8">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
+          <article class="publication-item reveal"><span class="pub-no">09</span><div><h3>Geospatial driven machine learning approach for flood susceptibility mapping in southeastern region of Bangladesh</h3><p><em>Discover Geoscience</em> · 2026</p></div><a href="https://doi.org/10.1007/s44288-026-00572-9" target="_blank" rel="noopener" aria-label="Open DOI for publication 9">DOI <svg class="icon"><use href="#i-arrow"/></svg></a></article>
         </div>
-        <div class="manuscript-block reveal">
-          <div class="manuscript-heading"><span>IN THE REVIEW PROCESS</span><strong>06</strong><h3>Manuscripts under review</h3><p>Listed as under review in the supplied research CV.</p></div>
-          <div class="manuscript-list">
-            <article><span>2026 · ENVIRONMENTAL SYSTEMS RESEARCH</span><h4>Blue-Green-Gray Landscape Synergies and Seasonal Urban Surface Heat Dynamics Using Spatial Machine Learning Modeling</h4></article>
-            <article><span>2026 · COMPUTATIONAL URBAN SCIENCE</span><h4>Uncertainty-Aware Urban Digital Twin Reveals Seasonal Shifts in Blue-Green-Gray Cooling under Future Urban Growth</h4></article>
-            <article><span>2026 · DISCOVER HAZARDS</span><h4>Spatio-Temporal Drought Analysis Using Normalized Difference Vegetation Index and Land Surface Temperature over Khustia Region of Bangladesh</h4></article>
-            <article><span>2026 · EARTH SYSTEMS AND ENVIRONMENT</span><h4>Mapping the Invisible Threat of Russell’s Viper (Daboia russelii) Snakebite Risk Using GeoAI-Integrated Machine Learning and Ensemble Modeling</h4></article>
-            <article><span>2026 · DISCOVER CITIES</span><h4>Climate Vulnerability Mapping for Resilient WASH Investment Using Geospatial Decision-Support Framework</h4></article>
-            <article><span>2026 · REVIEW MANUSCRIPT</span><h4>Artificial Intelligence and Geospatial Methods for Decision-Grade Urban Heat and Microclimate Assessment: A Critical Integrative Review</h4></article>
+
+        <div class="under-review reveal">
+          <div class="under-review-heading"><span class="section-index">CURRENT RESEARCH</span><h3>Manuscripts under review</h3><p>Six manuscripts listed as under review in the supplied CV.</p></div>
+          <div class="review-grid">
+            <article><span>01 · ENVIRONMENTAL SYSTEMS RESEARCH</span><h4>Blue-Green-Gray Landscape Synergies and Seasonal Urban Surface Heat Dynamics Using Spatial Machine Learning Modeling</h4></article>
+            <article><span>02 · COMPUTATIONAL URBAN SCIENCE</span><h4>Uncertainty-Aware Urban Digital Twin Reveals Seasonal Shifts in Blue-Green-Gray Cooling under Future Urban Growth</h4></article>
+            <article><span>03 · DISCOVER HAZARDS</span><h4>Spatio-Temporal Drought Analysis Using Normalized Difference Vegetation Index and Land Surface Temperature over Khustia Region of Bangladesh</h4></article>
+            <article><span>04 · EARTH SYSTEMS AND ENVIRONMENT</span><h4>Mapping the Invisible Threat of Russell’s Viper (Daboia russelii) Snakebite Risk Using GeoAI-Integrated Machine Learning and Ensemble Modeling</h4></article>
+            <article><span>05 · DISCOVER CITIES</span><h4>Climate Vulnerability Mapping for Resilient WASH Investment Using Geospatial Decision-Support Framework</h4></article>
+            <article><span>06 · REVIEW MANUSCRIPT</span><h4>Artificial Intelligence and Geospatial Methods for Decision-Grade Urban Heat and Microclimate Assessment: A Critical Integrative Review</h4></article>
           </div>
-        </div>
-        <div class="conference-block reveal">
-          <div class="conference-title"><span>ALSO PRESENTED AT</span><h3>Conferences &amp; proceedings</h3></div>
-          <ul>
-            <li><span>2026</span><p>Applicability of the 3R Waste Management System in Khulna City of Bangladesh — EFAST, PUST, Bangladesh.</p></li>
-            <li><span>2026</span><p>Urban Thermal Dynamics and Future Heat Intensity Prediction Using Remote Sensing and Machine Learning — ICSDS, Sri Lanka.</p></li>
-            <li><span>2026</span><p>Mapping Climate Vulnerability to Guide WASH Investment: A GIS–Remote Sensing Framework for Khulna City — International Conference on WASH Financing &amp; Sustainability, Nepal.</p></li>
-            <li><span>2025</span><p>Geospatial Assessment of Cooling Demand in Jashore District, Bangladesh — ReShape 2050, International Conference on Climate Action and Sustainable Pathways.</p></li>
-          </ul>
         </div>
       </div>
     </section>
 
     <section class="section experience-section" id="experience">
       <div class="container">
-        <div class="section-topline reveal">
-          <div><div class="eyebrow"><span class="eyebrow-line"></span> 04 / BACKGROUND</div><h2>Education &amp; <span class="gradient-text">experience.</span></h2></div>
-          <p class="section-note">Academic training and applied research experience in environmental and disaster-related challenges.</p>
+        <div class="section-heading reveal">
+          <span class="section-index">04 / ACADEMIC JOURNEY</span>
+          <h2>Education &amp; <em>experience.</em></h2>
+          <p>Academic training, teaching and applied research in environmental and disaster-related challenges.</p>
         </div>
-        <div class="background-grid">
-          <div class="background-column reveal">
-            <div class="column-heading"><span class="column-icon">◎</span><h3>Education</h3></div>
-            <div class="timeline-item"><div class="timeline-date">JUL 2024 — OCT 2026</div><h4>M.Sc. in Disaster Management</h4><p>Institute of Disaster Management, Khulna University of Engineering and Technology (KUET)</p><span class="grade">CGPA 3.75 / 4.00</span></div>
-            <div class="timeline-item"><div class="timeline-date">JAN 2019 — APR 2024</div><h4>B.Sc. (Hons.) in Environmental Science and Disaster Management</h4><p>Gopalganj Science and Technology University (GSTU)</p><span class="grade">CGPA 3.44 / 4.00</span></div>
+        <div class="journey-grid">
+          <div class="journey-column reveal">
+            <div class="journey-title"><span class="journey-icon"><svg class="icon"><use href="#i-graduation"/></svg></span><h3>Education</h3></div>
+            <article class="timeline-entry"><span class="timeline-date">JUL 2024 — OCT 2026</span><h4>M.Sc. in Disaster Management</h4><p>Institute of Disaster Management, Khulna University of Engineering and Technology (KUET)</p><span class="result-pill">CGPA 3.75 / 4.00</span></article>
+            <article class="timeline-entry"><span class="timeline-date">JAN 2019 — APR 2024</span><h4>B.Sc. (Hons.) in Environmental Science and Disaster Management</h4><p>Gopalganj Science and Technology University (GSTU)</p><span class="result-pill">CGPA 3.44 / 4.00</span></article>
           </div>
-          <div class="background-column reveal reveal-delay">
-            <div class="column-heading"><span class="column-icon">⌁</span><h3>Professional experience</h3></div>
-            <div class="timeline-item"><div class="timeline-date">JUL 2025 — JUL 2026 · UGC FUNDED</div><h4>Research Assistant</h4><p>Participatory Evacuation Planning and Disaster Management, Khulna, Bangladesh. Field data collection and integration of social network analysis with GIS to assess climate-induced migration, community vulnerability and evacuation planning.</p></div>
-            <div class="timeline-item"><div class="timeline-date">NOV 2025 — APR 2026 · UGC FUNDED</div><h4>Research Assistant</h4><p>Water Vulnerability Assessment of Khulna City Using the Water Poverty Index. GIS-based assessment of urban water vulnerability and water security challenges.</p></div>
-            <div class="timeline-item"><div class="timeline-date">FEB 2025 — MAY 2025 · GIZ FUNDED</div><h4>Research Assistant</h4><p>Informal Settlement Mapping and Selection Based on Climate Change and Disaster Vulnerability in Secondary Cities of Bangladesh. Spatial mapping and climate-disaster vulnerability assessment.</p></div>
-            <div class="timeline-item"><div class="timeline-date">JUL 2024 — DEC 2025</div><h4>Teaching Assistant</h4><p>Institute of Disaster Management, Khulna University of Engineering and Technology (KUET).</p></div>
+          <div class="journey-column reveal reveal-delay">
+            <div class="journey-title"><span class="journey-icon"><svg class="icon"><use href="#i-briefcase"/></svg></span><h3>Research &amp; teaching</h3></div>
+            <article class="timeline-entry"><span class="timeline-date">JUL 2025 — JUL 2026 · UGC-FUNDED</span><h4>Research Assistant · Participatory Evacuation Planning and Disaster Management</h4><p>Conducted field data collection and integrated social network analysis with GIS to assess climate-induced migration, community vulnerability and evacuation planning.</p></article>
+            <article class="timeline-entry"><span class="timeline-date">NOV 2025 — APR 2026 · UGC-FUNDED</span><h4>Research Assistant · Water Vulnerability Assessment of Khulna City</h4><p>Applied the Water Poverty Index (WPI) and GIS-based assessment to evaluate urban water security challenges.</p></article>
+            <article class="timeline-entry"><span class="timeline-date">FEB 2025 — MAY 2025 · GIZ-FUNDED</span><h4>Research Assistant · Informal Settlement Mapping and Selection</h4><p>Performed spatial mapping and climate-disaster vulnerability assessment of informal settlements in secondary cities of Bangladesh.</p></article>
+            <article class="timeline-entry"><span class="timeline-date">JUL 2024 — DEC 2025</span><h4>Teaching Assistant · Institute of Disaster Management, KUET</h4><p>Teaching Assistant appointment within the Institute of Disaster Management at Khulna University of Engineering and Technology.</p></article>
           </div>
         </div>
+
         <div class="thesis-grid reveal">
-          <article class="thesis-card"><span class="thesis-label">POSTGRADUATE THESIS</span><h3>Urban Heat Monitoring and Blue Green Gray Synergy Using Digital Twin Framework and ML Approach</h3><p>Examined urban heat patterns, human heat exposure and vulnerability, blue-green-gray configurations, and machine-learning approaches for climate-responsive urban planning.</p></article>
-          <article class="thesis-card"><span class="thesis-label">UNDERGRADUATE THESIS</span><h3>Assessment of heavy metal contamination in farmland soil, rice and vegetables and its public health risks in Nagarkanda, Bangladesh</h3><p>Investigated arsenic, lead, chromium and cadmium in farmland soil and food crops, including dietary intake and associated health risks.</p></article>
+          <article class="thesis-card thesis-ms"><span class="thesis-label">POSTGRADUATE THESIS</span><span class="thesis-icon"><svg class="icon"><use href="#i-chart"/></svg></span><h3>Urban Heat Monitoring and Blue Green Gray Synergy Using Digital Twin Framework and ML Approach</h3><p>Analysed urban heat island patterns, human heat exposure and vulnerability, blue-green-gray configurations, and machine-learning approaches for climate-responsive urban planning.</p></article>
+          <article class="thesis-card thesis-bs"><span class="thesis-label">UNDERGRADUATE THESIS</span><span class="thesis-icon"><svg class="icon"><use href="#i-leaf"/></svg></span><h3>Assessment of heavy metal contamination in farmland soil, rice and vegetables and its public health risks in Nagarkanda, Bangladesh</h3><p>Investigated arsenic, lead, chromium and cadmium in farmland soil and food crops, including dietary intake and associated health risks.</p></article>
+        </div>
+
+        <div class="conference-panel reveal">
+          <div><span class="section-index">KNOWLEDGE EXCHANGE</span><h3>Conference contributions</h3></div>
+          <ul>
+            <li><span>2026</span><p>Applicability of the 3R Waste Management System in Khulna City of Bangladesh · EFAST, PUST, Bangladesh.</p></li>
+            <li><span>2026</span><p>Urban Thermal Dynamics and Future Heat Intensity Prediction Using Remote Sensing and Machine Learning · ICSDS, Sri Lanka.</p></li>
+            <li><span>2026</span><p>Mapping Climate Vulnerability to Guide WASH Investment: A GIS–Remote Sensing Framework for Khulna City · International Conference on WASH Financing &amp; Sustainability, Nepal.</p></li>
+            <li><span>2025</span><p>Geospatial Assessment of Cooling Demand in Jashore District, Bangladesh · ReShape 2050, International Conference on Climate Action and Sustainable Pathways.</p></li>
+          </ul>
         </div>
       </div>
     </section>
 
     <section class="section skills-section" id="skills">
       <div class="container skills-layout">
-        <div class="skills-intro reveal"><div class="eyebrow"><span class="eyebrow-line"></span> 05 / TOOLKIT</div><h2>Methods &amp; <span class="gradient-text">technical skills.</span></h2><p>Tools and methods I use to collect, process, analyse and communicate environmental and geospatial information.</p></div>
-        <div class="skill-groups reveal">
-          <div class="skill-row"><div class="skill-name">GIS &amp; remote sensing</div><div class="skill-chips"><span>ArcGIS</span><span>QGIS</span><span>Google Earth Engine</span><span>Spatial analysis</span></div></div>
-          <div class="skill-row"><div class="skill-name">Programming &amp; analysis</div><div class="skill-chips"><span>Python</span><span>JavaScript</span><span>SPSS</span><span>OriginPro</span><span>MS Excel</span></div></div>
-          <div class="skill-row"><div class="skill-name">Web &amp; documentation</div><div class="skill-chips"><span>HTML</span><span>CSS</span><span>LaTeX</span><span>MS Word</span><span>PowerPoint</span></div></div>
-          <div class="skill-row"><div class="skill-name">Research &amp; field methods</div><div class="skill-chips"><span>Machine learning</span><span>Environmental assessment</span><span>Field data collection</span><span>Heavy-metal testing</span><span>Water testing</span><span>LiDAR drone piloting</span></div></div>
+        <div class="section-heading reveal">
+          <span class="section-index">05 / TECHNICAL TOOLKIT</span>
+          <h2>Methods, tools &amp; <em>capabilities.</em></h2>
+          <p>Technical skills and applied methods listed in my academic and professional CV.</p>
+        </div>
+        <div class="skills-list reveal">
+          <div class="skill-group"><div class="skill-group-title"><svg class="icon"><use href="#i-map"/></svg> GIS &amp; remote sensing</div><div class="skill-chips"><span>ArcGIS</span><span>QGIS</span><span>Google Earth Engine</span><span>Spatial analysis</span></div></div>
+          <div class="skill-group"><div class="skill-group-title"><svg class="icon"><use href="#i-code"/></svg> Programming &amp; data analysis</div><div class="skill-chips"><span>Python</span><span>JavaScript</span><span>SPSS</span><span>OriginPro</span><span>MS Excel</span></div></div>
+          <div class="skill-group"><div class="skill-group-title"><svg class="icon"><use href="#i-layers"/></svg> Web &amp; documentation</div><div class="skill-chips"><span>HTML</span><span>CSS</span><span>LaTeX</span><span>MS Word</span><span>PowerPoint</span><span>Canva</span></div></div>
+          <div class="skill-group"><div class="skill-group-title"><svg class="icon"><use href="#i-leaf"/></svg> Field &amp; laboratory</div><div class="skill-chips"><span>Heavy-metal testing</span><span>Biological water testing</span><span>LiDAR drone piloting</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profiles-section">
+      <div class="container profiles-wrap reveal">
+        <div><span class="section-index">06 / CONNECT &amp; FOLLOW</span><h2>Find my work across <em>research networks.</em></h2><p>Follow my publications, research updates, professional activities and open-source projects.</p></div>
+        <div class="profile-links">
+          <a href="https://scholar.google.com/citations?user=ZbpOUv8AAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="profile-icon scholar"><svg class="icon"><use href="#i-scholar"/></svg></span><span><strong>Google Scholar</strong><small>Publications &amp; citations</small></span><svg class="icon profile-arrow"><use href="#i-arrow"/></svg></a>
+          <a href="https://www.researchgate.net/profile/Md-Refath-Hossan/research" target="_blank" rel="noopener"><span class="profile-icon researchgate"><svg class="icon"><use href="#i-research"/></svg></span><span><strong>ResearchGate</strong><small>Research profile</small></span><svg class="icon profile-arrow"><use href="#i-arrow"/></svg></a>
+          <a href="https://www.linkedin.com/in/md-refath-hossan-641377187/" target="_blank" rel="noopener"><span class="profile-icon linkedin"><svg class="icon"><use href="#i-linkedin"/></svg></span><span><strong>LinkedIn</strong><small>Professional network</small></span><svg class="icon profile-arrow"><use href="#i-arrow"/></svg></a>
+          <a href="https://github.com/refath070" target="_blank" rel="noopener"><span class="profile-icon github"><svg class="icon"><use href="#i-github"/></svg></span><span><strong>GitHub</strong><small>Code &amp; web applications</small></span><svg class="icon profile-arrow"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="container contact-inner reveal">
-        <div class="eyebrow"><span class="eyebrow-line"></span> 06 / GET IN TOUCH</div>
-        <h2>Let’s connect and <span class="gradient-text">work with data.</span></h2>
-        <p>I welcome research discussions, academic collaboration and opportunities related to GIS, remote sensing, climate science and disaster risk research.</p>
-        <a class="contact-email" href="mailto:refath.refathhossan10@gmail.com">refath.refathhossan10@gmail.com <span>↗</span></a>
-        <div class="contact-links"><a href="https://github.com/refath070" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/cv/Md_Refath_Hossan_Public_CV.pdf" target="_blank" rel="noopener">Public CV ↓</a></div>
+        <span class="section-index">07 / GET IN TOUCH</span>
+        <h2>Let's connect through <em>research.</em></h2>
+        <p>For academic collaboration, research opportunities, geospatial projects or professional enquiries, feel free to get in touch.</p>
+        <a class="contact-email" href="mailto:refath.refathhossan10@gmail.com"><svg class="icon"><use href="#i-mail"/></svg> refath.refathhossan10@gmail.com <svg class="icon icon-small"><use href="#i-arrow"/></svg></a>
+        <div class="contact-socials">
+          <a href="https://scholar.google.com/citations?user=ZbpOUv8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Md-Refath-Hossan/research" target="_blank" rel="noopener">ResearchGate</a>
+          <a href="https://www.linkedin.com/in/md-refath-hossan-641377187/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/refath070" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
       <div class="contact-decoration" aria-hidden="true">RH</div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark">RH</span><span class="brand-name">Md Refath Hossan<span class="brand-dot">.</span></span></a><span>Geospatial research for environmental resilience.</span><span>© <span id="year"></span> Md Refath Hossan</span></div>
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#home"><span class="brand-mark">RH</span><span>Md Refath Hossan</span></a>
+      <span>Academic &amp; Research Portfolio · <span id="year">2026</span></span>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
   </footer>
-  <script src="assets/js/main.js"></script>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
