@@ -130,6 +130,17 @@ h1 {
 }
 .profile-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
 .profile-availability { margin-top: 1rem; font-size: .86rem; }
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.1rem;
+  margin-top: .65rem;
+  color: var(--body);
+  font-size: .84rem;
+  font-weight: 600;
+}
+.profile-links a { text-underline-offset: .23em; }
+.profile-links a:hover { color: var(--accent); }
 .button {
   display: inline-flex;
   gap: .8rem;
@@ -229,24 +240,78 @@ h1 {
 .research-grid h3, .background-grid h3, .conference-block h3 {
   font: 600 1.48rem/1.2 var(--serif);
 }
-.research-grid p, .timeline-item p, .dashboard-link p { margin-top: .42rem; color: var(--body); }
-.dashboard-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
-.dashboard-link {
+.research-grid p, .timeline-item p { margin-top: .42rem; color: var(--body); }
+.dashboard-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.dashboard-card {
   display: flex;
-  height: 100%;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: flex-start;
-  gap: 1rem;
-  padding: 1rem 1.1rem;
+  height: 100%;
+  gap: .7rem;
+  padding: clamp(1rem, 2.55vw, 2rem);
   border: 1px solid var(--line);
-  border-radius: .35rem;
+  border-radius: .5rem;
+  background: var(--tint);
+}
+.dashboard-card p { color: var(--body); font-size: .94rem; }
+.dashboard-card h3 { font: 600 clamp(1.45rem, 2.6vw, 2rem)/1.12 var(--serif); }
+.dashboard-card .dashboard-scope {
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.dashboard-card .dashboard-key {
+  width: 100%;
+  padding-block: .55rem;
+  border-block: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .85rem;
+}
+.dashboard-key strong { color: var(--accent-dark); font-weight: 700; }
+.dashboard-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  margin-top: auto;
+  color: var(--accent);
+  font-size: .88rem;
+  font-weight: 700;
   text-decoration: none;
 }
-.dashboard-link:hover { border-color: #9ab9a6; background: var(--tint); }
-.dashboard-link h3 { font-size: 1rem; font-weight: 700; text-wrap: wrap; }
-.dashboard-link p { font-size: .875rem; }
-.dashboard-link > span { color: var(--accent); font-weight: 700; }
-.lab-link { margin-top: 1.15rem; }
+.dashboard-link:hover { text-decoration: underline; text-underline-offset: .25em; }
+.dashboard-featured { grid-column: 1 / -1; }
+.dashboard-featured .dashboard-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.4rem clamp(1.5rem, 4.5vw, 4rem);
+  padding: clamp(1.2rem, 3.3vw, 2.6rem);
+  border-color: #173c31;
+  background: linear-gradient(126deg, #163b30, #214b3d);
+  color: #fff;
+}
+.dashboard-overview { display: grid; gap: .7rem; }
+.dashboard-featured h3 { font-size: clamp(1.9rem, 4.2vw, 3.25rem); letter-spacing: -.037em; }
+.dashboard-featured p, .dashboard-featured .dashboard-scope { color: #e1eee5; }
+.dashboard-featured .dashboard-link { justify-self: start; color: #fff; }
+.dashboard-featured .dashboard-link:focus-visible { outline-color: #fff; }
+.atlas-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.atlas-metrics > div {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  min-width: 0;
+  padding: clamp(.65rem, 1.7vw, 1.2rem);
+  border: 1px solid #ffffff55;
+  border-radius: .35rem;
+  background: #ffffff0d;
+}
+.atlas-metrics dt { color: #e1eee5; font-size: .8rem; font-weight: 600; }
+.atlas-metrics dd { order: -1; font: 500 clamp(2.2rem, 4.5vw, 3.65rem)/1 var(--serif); }
+.lab-link { margin-top: 1.3rem; }
 .text-link { color: var(--accent); font-weight: 700; text-underline-offset: .22em; }
 .doi-link:hover, .text-link:hover { text-decoration: underline; text-underline-offset: .25em; }
 
@@ -323,6 +388,7 @@ h1 {
   .publication { grid-template-columns: 1fr; align-items: start; gap: .25rem; padding-block: .98rem; }
   .doi-link { justify-self: start; padding-left: 0; }
   .research-grid, .dashboard-list, .background-grid, .contact-inner, .method-list > div { grid-template-columns: 1fr; }
+  .dashboard-featured .dashboard-card { grid-template-columns: 1fr; }
 }
 
 @media print {
